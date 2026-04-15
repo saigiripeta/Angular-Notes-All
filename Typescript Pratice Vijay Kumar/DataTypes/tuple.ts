@@ -1,0 +1,1 @@
+var tuple:any=[10,true,'Happy',{prodname:'Samsung '}, 'Oneplus']
